@@ -1,0 +1,5 @@
+"""
+Log Analyzer - Pakiet główny
+
+
+"""

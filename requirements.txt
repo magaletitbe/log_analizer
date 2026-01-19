@@ -1,0 +1,11 @@
+# Log Analyzer - Requirements
+# 
+# Projekt używa TYLKO standardowej biblioteki Pythona (stdlib)
+# Nie wymaga instalacji żadnych zewnętrznych pakietów
+# 
+# Minimalna wersja Python: 3.10+
+# Zalecana wersja: Python 3.12+
+
+# Jeśli chcesz uruchomić testy (opcjonalne):
+# pytest>=7.0.0
+# pytest-cov>=4.0.0

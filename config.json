@@ -1,0 +1,17 @@
+{
+  "patterns": {
+    "sql_injection": "('|\"|\\bOR\\b|\\bAND\\b|--|;|\\/\\*|\\*\\/|xp_|sp_|UNION|SELECT)",
+    "path_traversal": "\\.\\.[/\\\\]",
+    "ip_address": "\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b"
+  },
+  "thresholds": {
+    "slow_request": 1.0,
+    "brute_force_attempts": 3
+  },
+  "description": "Konfiguracja dla Log Analyzer - regex patterns do wykrywania zagrożeń",
+  "patterns_explanation": {
+    "sql_injection": "Wykrywa typowe wzorce SQL Injection: apostrofy, OR/AND, komentarze SQL, komendy systemowe",
+    "path_traversal": "Wykrywa próby przejścia wyżej w strukturze katalogów (../ lub ..\\)",
+    "ip_address": "Wzorzec IPv4 do walidacji adresów IP"
+  }
+}
